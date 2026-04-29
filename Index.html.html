@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Random Quote Generator</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #000000, #000000);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+
+    .container {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        text-align: center;
+        width: 400px;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    #quote {
+        font-size: 20px;
+        color: #555;
+        margin-bottom: 20px;
+        min-height: 60px;
+    }
+
+    button {
+        padding: 12px 20px;
+        border: none;
+        background: #000000;
+        color: white;
+        font-size: 16px;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #000000;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Inspiration Quotes</h1>
+    <p id="quote">Click the button to get a quote</p>
+    <button onclick="newQuote()">New Quote</button>
+</div>
+
+<script>
+    const quotes = [
+        "Success starts with self-belief.",
+        "Push yourself, because no one else will.",
+        "Dream big and dare to fail.",
+        "Stay consistent, results will come.",
+        "Small progress is still progress.",
+        "Your only limit is your mind.",
+        "Work hard in silence, let success speak.",
+        "Great things take time."
+    ];
+
+    function newQuote() {
+        let randomIndex = Math.floor(Math.random() * quotes.length);
+        document.getElementById("quote").innerText = quotes[randomIndex];
+    }
+</script>
+
+</body>
+</html>
